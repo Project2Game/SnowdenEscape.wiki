@@ -16,3 +16,6 @@ git branch alden-backup-branch
 |   |   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
+
+http://gamejolt.com/f/game-maker-super-easy-typewriter-like-dialogue-example/1908
+http://apollo17.org/
